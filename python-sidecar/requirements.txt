@@ -1,0 +1,28 @@
+# ============================================
+# Sherlock AI - Python Backend Dependencies
+# ============================================
+# Install: pip install -r requirements.txt
+# For GPU: pip install onnxruntime-gpu (instead of onnxruntime)
+# ============================================
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+httpx==0.27.0
+pydantic==2.9.0
+numpy>=1.24.0
+Pillow>=10.0.0
+opencv-python-headless>=4.8.0
+
+# Face Detection
+insightface>=0.7.3
+onnxruntime>=1.16.0
+
+# OCR
+paddleocr>=2.7.0
+paddlepaddle>=2.5.0
+
+# Speech Recognition
+faster-whisper>=1.0.0
+
+# Eye Tracking
+mediapipe>=0.10.0
